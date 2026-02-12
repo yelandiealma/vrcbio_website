@@ -1,0 +1,779 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>夜嵐蝶Alma | VRChat Portfolio</title>
+  <meta name="description" content="夜嵐蝶Alma 的 VRChat 個人頁：自介、世界、角色、參與項目與表情包。" />
+  <link rel="stylesheet" href="./styles.css" />
+
+  <!-- Favicon / site icon -->
+  <link rel="icon" type="image/6.png" href="./img/6.png" />
+  <link rel="apple-touch-icon" href="./img/6.png" />
+</head>
+
+<body>
+  <header>
+    <div class="topbar">
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <img class="logoImg" src="./img/6.png" alt="" />
+        </div>
+        <div>
+          <h1 id="brandName">夜嵐蝶Alma</h1>
+
+        </div>
+      </div>
+
+      <nav aria-label="Main">
+        <a class="navlink" href="#about" data-nav="about"><span id="navAbout">自介</span></a>
+        <a class="navlink" href="#worlds" data-nav="worlds"><span id="navWorlds">世界</span></a>
+        <a class="navlink" href="#avatars" data-nav="avatars"><span id="navAvatars">角色</span></a>
+        <a class="navlink" href="#projects" data-nav="projects"><span id="navProjects">其他</span></a>
+        <a class="navlink" href="#memes" data-nav="memes"><span id="navMemes">表情包</span></a>
+      </nav>
+
+      <div class="lang" aria-label="Language">
+        <button class="langBtn" type="button" data-setlang="zh" aria-current="page">中文</button>
+        <button class="langBtn" type="button" data-setlang="en">English</button>
+        <button class="langBtn" type="button" data-setlang="ja">日本語</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="hero" id="about">
+      <div class="heroCard">
+        <div class="heroInner">
+          <div>
+            <div class="avatar" id="avatarBox" aria-label="Avatar">
+              <img src="./img/avatar/afk_sleep.png" alt="夜嵐蝶Alma avatar" class="avatarImg" />
+            </div>
+          </div>
+
+          <div>
+            <div class="titleRow">
+              <div class="titleLeft">
+                <div class="nameLine">
+                  <h2 id="name">夜嵐蝶Alma</h2>
+                  <div class="badgeMiniRow" aria-label="Badges">
+                    <img class="badgeImg" src="./img/badge/6years.png" alt="6 years" />
+                    <img class="badgeImg" src="./img/badge/6months.png" alt="6 months" />
+                    <img class="badgeImg" src="./img/badge/VRChat%20translator.png" alt="VRChat translator" />
+                    <img class="badgeImg" src="./img/badge/vrc%20cat.png" alt="vrc cat" />
+                    <img class="badgeImg" src="./img/badge/moble.png" alt="mobile" />
+                    <img class="badgeImg" src="./img/badge/candy.png" alt="candy" />
+                    <img class="badgeImg" src="./img/badge/one%20gift.png" alt="one gift" />
+                    <img class="badgeImg" src="./img/badge/vrcplus.png" alt="vrcplus" />
+                    <img class="badgeImg" src="./img/badge/2025heart.png" alt="2025 heart" />
+                  </div>
+                </div>
+                <div class="small" id="tagline">VRChat 世界創作 / 角色改模 / 翻譯協作</div>
+                <div class="small" id="jaNote" style="display:none; margin-top:6px;">※ 日本語は ChatGPT
+                  による翻訳です。</div>
+              </div>
+              <div class="chips" aria-label="Quick facts">
+                <div class="chip" id="age">20+</div>
+                <div class="chip" id="playtime">6000+ hrs</div>
+                <div class="chip" id="device">PICO 4 PRO + Rebocap</div>
+              </div>
+            </div>
+
+            <div class="metaGrid" aria-label="Profile">
+              <div class="meta">
+                <div class="k" id="kLang">語言</div>
+                <div class="v" id="vLang">中文、英文（中段程度）</div>
+              </div>
+              <div class="meta">
+                <div class="k" id="kOnline">上線時間</div>
+                <div class="v" id="vOnline">平日＆週末：除了深夜，其他時間不固定</div>
+              </div>
+              <div class="meta">
+                <div class="k" id="kFriend">交友風格</div>
+                <div class="v" id="vFriend">有緣會加</div>
+              </div>
+              <div class="meta">
+                <div class="k" id="kTouch">互動偏好</div>
+                <div class="v" id="vTouch">可以觸碰我的耳朵和尾巴，其他先不要</div>
+              </div>
+            </div>
+
+            <div class="links" aria-label="Social">
+              <a class="btn" href="https://x.com/yelandiealmaVRC" target="_blank" rel="noreferrer">X</a>
+              <a class="btn" href="https://yelandiealma.booth.pm/" target="_blank" rel="noreferrer">BOOTH</a>
+              <a class="btn" href="https://vrchat.com/home/user/usr_d58eb0b5-b301-4950-b2bd-8b81b1ab3f2d"
+                target="_blank" rel="noreferrer">VRChat</a>
+              <a class="btn secondary" href="#worlds" id="btnGoWorlds">看世界</a>
+              <a class="btn secondary" href="#projects" id="btnGoProjects">翻譯項目</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Worlds -->
+    <section id="worlds">
+      <div class="secHead">
+        <h3 id="secWorlds">世界</h3>
+        <!-- <p id="secWorldsSub">每個世界可放多張圖（支援 16:9 / 4:3 / 1:1），可切換</p> -->
+      </div>
+      <div class="grid">
+
+        <article class="card world" data-carousel>
+          <div class="media">
+            <div class="frame" data-aspect="4:3">
+              <img alt="夢境Dream" data-src="./img/world/Dream.png" />
+            </div>
+            <div class="carouselBar">
+              <div class="dots" aria-label="Slides"></div>
+            </div>
+          <div class="cardInner">
+            <div class="cardTitle">
+              <h4>夢境Dream</h4>
+              <div class="pill">Windows • 20 人 • 41.31 MB</div>
+            </div>
+            <p class="desc">一個含有小劇情的風景圖。有四個場景，別錯過啦~提示是筆電裡的日記ǃ</p>
+            <div class="links">
+              <a class="btn" href="https://vrchat.com/home/launch?worldId=wrld_47b4b625-b2b7-4735-a1d7-156bf4093e6f"
+                target="_blank" rel="noreferrer">VRChat 連結</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card world" data-carousel>
+          <div class="media">
+            <div class="frame" data-aspect="4:3">
+              <img alt="Dark Forest cover" data-src="./img/world/dark%20forest.png" />
+            </div>
+            <div class="carouselBar">
+              <div class="dots" aria-label="Slides"></div>
+            </div>
+          </div>
+          <div class="cardInner">
+            <div class="cardTitle">
+              <h4>Dark Forest</h4>
+              <div class="pill">Windows • 16 人 • 48.20 MB</div>
+            </div>
+            <p class="desc">WIP</p>
+            <div class="links">
+              <a class="btn" href="https://vrchat.com/home/world/wrld_70d63f1f-9e6f-442f-a0fb-542419373a4f"
+                target="_blank" rel="noreferrer">VRChat 連結</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card world" data-carousel>
+          <div class="media">
+            <div class="frame" data-aspect="4:3">
+              <img alt="Travel cover" data-src="./img/world/travel.png" />
+            </div>
+            <div class="carouselBar">
+              <div class="dots" aria-label="Slides"></div>
+            </div>
+          </div>
+          <div class="cardInner">
+            <div class="cardTitle">
+              <h4>旅遊紀錄-風景圖篇</h4>
+              <div class="pill">Windows • 40 人 • 16.28 MB</div>
+            </div>
+            <p class="desc">照片都自己拍的，沒有後期，不會照騙 ! 目前世界數量：75</p>
+            <div class="links">
+              <a class="btn" href="https://vrchat.com/home/world/wrld_fce183c3-809c-4c68-8e2a-709303b107fe"
+                target="_blank" rel="noreferrer">VRChat 連結</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="card world" data-carousel>
+          <div class="media">
+            <div class="frame" data-aspect="4:3">
+              <img alt="Small pink room cover" data-src="./img/world/small%20pink%20room.png" />
+            </div>
+            <div class="carouselBar">
+              <div class="dots" aria-label="Slides"></div>
+              <div class="carBtns">
+              </div>
+            </div>
+          </div>
+          <div class="cardInner">
+            <div class="cardTitle">
+              <h4>Small pink room</h4>
+              <div class="pill">Windows/Quest • 12 人 • 24.35/26.99 MB</div>
+            </div>
+            <p class="desc">World Practice 1</p>
+            <div class="links">
+              <a class="btn" href="https://vrchat.com/home/world/wrld_5e3d30a8-7edc-47cf-8f0b-b3fa8f8e17a3"
+                target="_blank" rel="noreferrer">VRChat 連結</a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Avatars -->
+    <section id="avatars">
+      <div class="secHead">
+        <h3 id="secAvatars">角色（改模）</h3>
+        <!-- <p id="secAvatarsSub">大量照片瀑布流（自適應欄數）。每張圖可指定 16:9 / 4:3 / 1:1</p>-->
+      </div>
+
+      <div class="grid">
+        <article class="card" style="grid-column: span 12;">
+          <div class="cardInner">
+            <div class="cardTitle">
+              <h4 id="avatarTitle">改模</h4>
+            </div>
+            <div class="masonry masonryAvatars" id="avatarMasonry" aria-label="Avatar gallery">
+              <!-- 會由下方 JS 的 avatarImages 自動生成；只要把檔名加進陣列即可 -->
+            </div>
+            <!-- <div class="note">提示：GitHub Pages 純前端無法「自動掃描資料夾」列出所有圖片，所以要嘛你手動加 HTML、要嘛用下面的 avatarImages 清單集中管理。現在使用清單自動生成。-->
+          </div>
+      </div>
+      </article>
+      </div>
+    </section>
+
+    <!-- Other -->
+    <section id="projects">
+      <div class="secHead">
+        <h3 id="secProjects">其他</h3>
+        <p id="secProjectsSub">本人非專業翻譯，若你在使用上有問題，皆歡迎詢問 / 糾錯！</p>
+      </div>
+
+      <div class="grid">
+        <article class="card">
+          <div class="cardInner">
+            <div class="cardTitle">
+              <h4 id="secParticipation">參與項目</h4>
+              <div class="pill">Links</div>
+            </div>
+            <div class="small" id="secTransLabel" style="margin-top:6px;">繁體中文翻譯</div>
+            <div class="tagWrap" aria-label="Translation projects">
+              <a class="tagLink" href="https://vrc-get.anatawa12.com/zh-hant/alcom/" target="_blank"
+                rel="noreferrer">ALCOM</a>
+              <a class="tagLink" href="https://lilxyzw.github.io/lilToon/" target="_blank" rel="noreferrer">lilToon</a>
+              <a class="tagLink" href="https://github.com/bdunderscore/ndmf" target="_blank"
+                rel="noreferrer">Non-Destructive Modular Framework (NDMF)</a>
+              <a class="tagLink" href="https://modular-avatar.nadena.dev/" target="_blank" rel="noreferrer">Modular
+                Avatar (MA)</a>
+              <a class="tagLink" href="https://booth.pm/zh-tw/items/4885109" target="_blank" rel="noreferrer">Avatar
+                Optimizer (AAO)</a>
+              <a class="tagLink" href="https://eni.booth.pm/items/5530958" target="_blank" rel="noreferrer">Make It MMD
+                (MIM)</a>
+              <a class="tagLink" href="https://booth.pm/zh-tw/items/4864776" target="_blank" rel="noreferrer">Light
+                Limit Changer V1 (LLC)</a>
+              <a class="tagLink" href="https://hhotatea.booth.pm/items/6902222" target="_blank"
+                rel="noreferrer">AvatarPoseLibrary (APL)</a>
+            </div>
+          </div>
+        </article>
+
+        <!---<article class="card">
+          <div class="cardInner">
+            <div class="cardTitle">
+              <h4 id="secDocs">文檔</h4>
+              <div class="pill">Links</div>
+            </div>
+            <p class="desc" id="secDocsSub">（之後可在這裡放教學、筆記、下載、或整理文檔連結）</p>
+            <div class="tagWrap" aria-label="Documents">
+              <a class="tagLink" href="#" onclick="return false;">Coming soon</a>
+            </div>
+          </div>
+        </article>--->
+      </div>
+    </section>
+
+    <!-- Memes -->
+    <section id="memes">
+      <div class="secHead">
+        <h3 id="secMemes">表情包</h3>
+        <p id="secMemesSub">以下是我的表情包，歡迎取用！</p>
+      </div>
+
+      <div class="grid">
+        <article class="card" style="grid-column: span 12;">
+          <div class="cardInner">
+            <div class="cardTitle">
+              <h4 id="memeTitle">表情包合集</h4>
+            </div>
+            <div class="masonry masonryMemes" id="memeMasonry" aria-label="Meme gallery">
+              <a class="mItem" href="#" onclick="return false;" title="Meme">
+                <div class="mFrame" data-aspect="1:1">
+                  <div class="ph">Meme（1:1）</div>
+                  <img alt="Meme 01" data-src="./img/sticker/smile.gif" loading="lazy" />
+                </div>
+              </a>
+
+              <a class="mItem" href="#" onclick="return false;" title="Meme">
+                <div class="mFrame" data-aspect="4:3">
+                  <div class="ph">Meme（4:3）</div>
+                  <img alt="Meme 02" data-src="./img/sticker/hmmm.png" loading="lazy" />
+                </div>
+              </a>
+
+              <a class="mItem" href="#" onclick="return false;" title="Meme">
+                <div class="mFrame" data-aspect="16:9">
+                  <div class="ph">Meme（16:9）</div>
+                  <img alt="Meme 03" data-src="./img/sticker/scared.png" loading="lazy" />
+                </div>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+    </section>
+
+    <!-- Notice (QR warning) -->
+    <section id="notice">
+      <div class="secHead">
+      </div>
+      <div class="grid">
+        <article class="card" style="grid-column: span 12;">
+          <div class="cardInner">
+            <p class="footerP" id="footerWarnZh">我有給我的角色加上這個網站的 QRCode，假如你遇到任何一個角色有此 QRCode 但作者並不是上面的 VRChat 帳號，請務必聯繫我。</p>
+            <p class="footerP" id="footerWarnEn">I have added this website's QR code to my avatar. If you see any avatar with this QR code but the author isn't the VRChat account above, please contact me immediately.</p>
+            <p class="footerP" id="footerWarnJa">私のアバターにこのウェブサイトのQRコードを追加しました。このQRコードが付いているアバターで、作成者が上記のVRChatアカウントではない場合は、必ず私に連絡してください。(ChatGPTを使用して翻訳)</p>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p id="footerMadeBy" style="all: unset; display: block; text-align: center;">網頁由 ChatGPT 製作</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      // -----------------------------
+      // Debug logs (no behavior change)
+      // -----------------------------
+      console.log('[Init] Script start');
+      console.log('[Init] UserAgent:', navigator.userAgent);
+      console.log('[Init] Viewport:', { w: window.innerWidth, h: window.innerHeight, dpr: window.devicePixelRatio });
+      console.log('[Init] Base URL:', location.href);
+      console.log('[Init] Pathname:', location.pathname);
+      console.log('[Init] Document readyState:', document.readyState);
+      console.log('[Init] DOM counts:', {
+        sections: document.querySelectorAll('section').length,
+        cards: document.querySelectorAll('.card').length,
+        worldCards: document.querySelectorAll('article.card.world').length,
+        carouselMarked: document.querySelectorAll('[data-carousel]').length,
+      });
+
+      // -----------------------------
+      // i18n (single-file, instant switch)
+      // -----------------------------
+      const i18n = {
+        zh: {
+          brandName: '夜嵐蝶Alma',
+          navAbout: '自介',
+          navWorlds: '世界',
+          navAvatars: '角色',
+          navProjects: '其他',
+          navMemes: '表情包',
+          tagline: 'VRChat 世界創作 / 角色改模 / 翻譯協作',
+          kLang: '語言',
+          vLang: '中文、英文（中段程度）',
+          kOnline: '上線時間',
+          vOnline: '平日＆週末：除了深夜，其他時間不固定',
+          kFriend: '交友風格',
+          vFriend: '有緣會加',
+          kTouch: '互動偏好',
+          vTouch: '可以觸碰我的耳朵和尾巴，其他先不要',
+          btnGoWorlds: '看世界',
+          btnGoProjects: '翻譯項目',
+          secWorlds: '世界',
+          secWorldsSub: '每個世界可放多張圖（支援 16:9 / 4:3 / 1:1），可切換',
+          secAvatars: '角色（改模）',
+          secAvatarsSub: '大量照片瀑布流（自適應欄數）。每張圖可指定 16:9 / 4:3 / 1:1',
+          avatarTitle: '改模',
+          secProjects: '其他',
+          secProjectsSub: '本人非專業翻譯，若你在使用上有問題，皆歡迎詢問 / 糾錯！',
+          secParticipation: '參與項目',
+          secTransLabel: '繁體中文翻譯',
+          secDocs: '文檔',
+          secDocsSub: '（之後可在這裡放教學、筆記、下載、或整理文檔連結）',
+          secMemes: '表情包',
+          secMemesSub: '以下是我的表情包，歡迎取用！',
+          memeTitle: '表情包合集',
+          deployTitle: 'GitHub Pages 部署提示',
+          deployNote: '單檔三語：同一頁按鈕即時切換（不換頁）。',
+          footerTitle: '重要提醒',
+          footerWarnZh: '我有給我的角色加上這個網站的 QRCode，假如你遇到任何一個角色有此 QRCode 但作者並不是上面的 VRChat 帳號，請務必聯繫我。',
+          footerWarnEn: "I have added this website's QR code to my avatar. If you see any avatar with this QR code but the author isn't the VRChat account above, please contact me immediately.",
+          footerWarnJa: '私のアバターにこのウェブサイトのQRコードを追加しました。このQRコードが付いているアバターで、作成者が上記のVRChatアカウントではない場合は、必ず私に連絡してください。(ChatGPTを使用して翻訳)',
+          footerMadeBy: '網頁由 ChatGPT 製作'
+        },
+        en: {
+          brandName: 'Yelandie Alma',
+          navAbout: 'About',
+          navWorlds: 'Worlds',
+          navAvatars: 'Avatars',
+          navProjects: 'Other',
+          navMemes: 'Stickers',
+          tagline: 'VRChat worlds / avatar edits / translation contributions',
+          kLang: 'Languages',
+          vLang: 'Chinese, English (intermediate)',
+          kOnline: 'Online time',
+          vOnline: 'Weekdays & weekends: flexible except late night',
+          kFriend: 'Friend style',
+          vFriend: 'Add if we vibe',
+          kTouch: 'Interaction',
+          vTouch: 'Ears & tail touches OK, please avoid other contact for now',
+          btnGoWorlds: 'View worlds',
+          btnGoProjects: 'Translation',
+          secWorlds: 'Worlds',
+          secWorldsSub: 'Each world supports multiple images (16:9 / 4:3 / 1:1).',
+          secAvatars: 'Avatar edits',
+          secAvatarsSub: 'Masonry layout for lots of photos (responsive columns).',
+          avatarTitle: 'Avatar edit gallery',
+          secProjects: 'Other',
+          secProjectsSub: '',
+          secParticipation: 'Contributions',
+          secTransLabel: 'Traditional Chinese translation',
+          secDocs: 'Docs',
+          secDocsSub: '(Add guides, notes, downloads, or document links here later.)',
+          secMemes: 'Stickers',
+          secMemesSub: 'My sticker pack — feel free to use.',
+          memeTitle: 'Sticker gallery',
+          deployTitle: 'GitHub Pages deployment',
+          deployNote: 'Single HTML with instant language switching (no page reload).',
+          footerTitle: 'Notice',
+          footerWarnZh: 'I have added this website\'s QR code to my avatar. If you see any avatar with this QR code but the author isn\'t the VRChat account above, please contact me immediately.',
+          footerWarnEn: "I have added this website's QR code to my avatar. If you see any avatar with this QR code but the author isn't the VRChat account above, please contact me immediately.",
+          footerWarnJa: '私のアバターにこのウェブサイトのQRコードを追加しました。このQRコードが付いているアバターで、作成者が上記のVRChatアカウントではない場合は、必ず私に連絡してください。(ChatGPTを使用して翻訳)',
+          footerMadeBy: 'Made with ChatGPT'
+        },
+        ja: {
+          brandName: '夜嵐蝶Alma',
+          navAbout: '自己紹介',
+          navWorlds: 'ワールド',
+          navAvatars: 'アバター',
+          navProjects: 'その他',
+          navMemes: 'スタンプ',
+          tagline: 'VRChat ワールド制作 / アバター改変 / 翻訳協力',
+          kLang: '言語',
+          vLang: '中国語、英語（中級）',
+          kOnline: 'ログイン時間',
+          vOnline: '平日・週末：深夜以外は不定期',
+          kFriend: 'フレンド方針',
+          vFriend: 'ご縁があれば追加',
+          kTouch: '交流',
+          vTouch: '耳と尻尾はOK、ほかは今は控えてください',
+          btnGoWorlds: 'ワールドを見る',
+          btnGoProjects: '翻訳',
+          secWorlds: 'ワールド',
+          secWorldsSub: '各ワールドは複数画像に対応（16:9 / 4:3 / 1:1）。',
+          secAvatars: 'アバター改変',
+          secAvatarsSub: '大量写真向けの瀑布流（Masonry）。',
+          avatarTitle: 'アバター改変ギャラリー',
+          secProjects: 'その他',
+          secProjectsSub: '',
+          secParticipation: '参加項目',
+          secTransLabel: '繁体字中国語の翻訳',
+          secDocs: 'ドキュメント',
+          secDocsSub: '（後でガイド、メモ、ダウンロード、文書リンクなどをここに追加できます）',
+          secMemes: 'スタンプ',
+          secMemesSub: 'スタンプはご自由にどうぞ。',
+          memeTitle: 'スタンプギャラリー',
+          deployTitle: 'GitHub Pages 配置',
+          deployNote: '単一HTMLで即時言語切替（ページ遷移なし）。'
+        }
+      };
+
+      function setText(id, value) {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.textContent = value;
+      }
+
+      function setLang(lang) {
+        const dict = i18n[lang] || i18n.zh;
+        Object.entries(dict).forEach(([k, v]) => setText(k, v));
+
+        const jaNote = document.getElementById('jaNote');
+        if (jaNote) jaNote.style.display = (lang === 'ja') ? 'block' : 'none';
+
+        document.querySelectorAll('.langBtn').forEach(btn => {
+          btn.setAttribute('aria-current', btn.dataset.setlang === lang ? 'page' : 'false');
+        });
+
+        try { localStorage.setItem('site_lang', lang); } catch (e) { }
+        document.documentElement.lang = (lang === 'zh') ? 'zh-Hant' : lang;
+
+        console.log('[i18n] setLang:', lang);
+      }
+
+      document.querySelectorAll('.langBtn').forEach(btn => {
+        btn.addEventListener('click', () => setLang(btn.dataset.setlang));
+      });
+
+      let saved = null;
+      try { saved = localStorage.getItem('site_lang'); } catch (e) { }
+      const nav = (navigator.language || '').toLowerCase();
+      const initial = saved || (nav.startsWith('ja') ? 'ja' : nav.startsWith('en') ? 'en' : 'zh');
+      setLang(initial);
+
+      // -----------------------------
+      // Scroll spy: highlight nav item
+      // -----------------------------
+      const sectionIds = ['about', 'worlds', 'avatars', 'projects', 'memes'];
+      const navLinks = Array.from(document.querySelectorAll('.navlink'));
+      console.log('[ScrollSpy] navLinks:', navLinks.length, 'sections:', sectionIds);
+
+      if (window.IntersectionObserver && navLinks.length) {
+        const obs = new IntersectionObserver((entries) => {
+          // Only log when something becomes active to avoid spam
+          for (const e of entries) {
+            if (!e.isIntersecting) continue;
+            const id = e.target.id;
+            console.log('[ScrollSpy] Active section:', id);
+            navLinks.forEach(a => a.classList.toggle('active', a.getAttribute('href') === `#${id}`));
+          }
+        }, { rootMargin: "-50% 0px -45% 0px", threshold: 0 });
+
+        sectionIds.forEach(id => {
+          const el = document.getElementById(id);
+          if (el) {
+            obs.observe(el);
+          } else {
+            console.warn('[ScrollSpy] Missing section element:', id);
+          }
+        });
+      } else {
+        console.warn('[ScrollSpy] IntersectionObserver not available or no nav links');
+      }
+
+      // -----------------------------
+      // Carousel
+      // -----------------------------
+      function initCarousel(card) {
+        const frame = card.querySelector('.frame');
+        const imgs = frame ? Array.from(frame.querySelectorAll('img')) : [];
+        const dotsWrap = card.querySelector('.dots');
+        const prevBtn = card.querySelector('[data-prev]');
+        const nextBtn = card.querySelector('[data-next]');
+
+        // Debug: dump basic card info
+        const title = (card.querySelector('h4')?.textContent || '').trim();
+        const img0 = imgs[0];
+        const img0Src = img0 ? { src: img0.getAttribute('src'), dataSrc: img0.getAttribute('data-src') } : null;
+        console.log('[Carousel] init card', { title, hasFrame: !!frame, imgs: imgs.length, dots: !!dotsWrap, img0: img0Src });
+
+        if (!frame || !dotsWrap || imgs.length === 0) return;
+
+        dotsWrap.innerHTML = '';
+        imgs.forEach((_, i) => {
+          const d = document.createElement('button');
+          d.className = 'dot';
+          d.type = 'button';
+          d.setAttribute('aria-label', `Slide ${i + 1}`);
+          d.addEventListener('click', () => show(i));
+          dotsWrap.appendChild(d);
+        });
+
+        let index = 0;
+
+        function hydrate(i) {
+          const img = imgs[i];
+          if (!img) return;
+          const src = (img.getAttribute('data-src') || '').trim();
+          if (src && !img.getAttribute('src')) {
+            img.setAttribute('src', src);
+            console.log('[Carousel] hydrate img', i, src);
+          }
+        }
+
+        function show(i) {
+          index = (i + imgs.length) % imgs.length;
+          console.log('[Carousel] show index', index, 'total', imgs.length);
+
+          let anyReal = false;
+          imgs.forEach((img, j) => {
+            hydrate(j);
+            const hasSrc = (img.getAttribute('data-src') || '').trim().length > 0;
+            if (hasSrc) anyReal = true;
+            img.style.display = (j === index && hasSrc) ? 'block' : 'none';
+          });
+
+          const ph = frame.querySelector('.ph');
+          if (ph) ph.style.display = anyReal ? 'none' : 'block';
+
+          const dots = Array.from(dotsWrap.querySelectorAll('.dot'));
+          dots.forEach((d, j) => d.setAttribute('aria-current', j === index ? 'true' : 'false'));
+        }
+
+        prevBtn?.addEventListener('click', () => show(index - 1));
+        nextBtn?.addEventListener('click', () => show(index + 1));
+
+        if (imgs.length <= 1) {
+          dotsWrap.style.display = 'none';
+          if (prevBtn) prevBtn.style.display = 'none';
+          if (nextBtn) nextBtn.style.display = 'none';
+        }
+
+        show(0);
+      }
+
+      const carouselCards = document.querySelectorAll('[data-carousel]');
+      console.log('[Carousel] total cards:', carouselCards.length);
+
+      // Debug: list every marked carousel card to help spot ones that "should not" be carousel
+      try {
+        const list = Array.from(carouselCards).map((card, idx) => {
+          const title = (card.querySelector('h4')?.textContent || '').trim();
+          const img = card.querySelector('.frame img');
+          return {
+            idx,
+            title,
+            imgSrc: img?.getAttribute('src') || null,
+            imgDataSrc: img?.getAttribute('data-src') || null,
+            hasDots: !!card.querySelector('.dots'),
+            hasPrev: !!card.querySelector('[data-prev]'),
+            hasNext: !!card.querySelector('[data-next]'),
+          };
+        });
+        console.table(list);
+      } catch (e) {
+        console.warn('[Carousel] console.table failed:', e);
+      }
+
+      carouselCards.forEach(initCarousel);
+
+      // -----------------------------
+      // Masonry: hydrate images + aspect
+      // -----------------------------
+      function initMasonry() {
+        // Masonry uses natural image ratios; no aspect forcing
+
+        const frames = document.querySelectorAll('.mFrame');
+        console.log('[Masonry] frames:', frames.length);
+
+        frames.forEach((frame, idx) => {
+
+          const img = frame.querySelector('img');
+          const ph = frame.querySelector('.ph');
+          if (!img) {
+            console.warn('[Masonry] missing img at index', idx, frame);
+            return;
+          }
+
+          const src = (img.getAttribute('data-src') || '').trim();
+          if (src) {
+            img.setAttribute('src', src);
+            img.style.display = 'block';
+            if (ph) ph.style.display = 'none';
+            console.log('[Masonry] hydrate img', idx, src);
+          } else {
+            img.style.display = 'none';
+            if (ph) ph.style.display = 'block';
+          }
+        });
+      }
+
+      // -----------------------------
+      // Gallery data (edit here)
+      // -----------------------------
+      const avatarImages = [
+        // ✅ 把你的改模作品集圖片都加在這裡（會自動生成瀑布流項目）
+        { src: './img/avatar/butterfly_girl.png', alt: 'butterfly girl' },
+        { src: './img/avatar/dragon_ukon_scared.png', alt: 'dragon_ukon_scared' },
+        { src: './img/avatar/dragon_ukon_sleep.png', alt: 'dragon_ukon_sleep' },
+        { src: './img/avatar/summerfish.png', alt: 'summerfish' },
+        { src: './img/avatar/ukon_angel_black.png', alt: 'ukon_angel_black' },
+        { src: './img/avatar/ukon_angel_white.png', alt: 'ukon_angel_white' },
+        { src: './img/avatar/ukon_bad.png', alt: 'ukon_bad' },
+        { src: './img/avatar/ukon_loli.png', alt: 'ukon_loli' },
+        { src: './img/avatar/vlau_1.png', alt: 'vlau_1' },
+        { src: './img/avatar/vlau_2.png', alt: 'vlau_2' },
+        { src: './img/avatar/ukon_black_cat.png', alt: 'ukon_black_cat' },
+        { src: './img/avatar/flower_dress.png', alt: 'flower_dress' },
+        { src: './img/avatar/sleep3.png', alt: 'sleep3' },
+
+        // 例：{ src: './img/avatar/xxx.png', aspect: '1:1', alt: 'xxx' },
+      ];
+
+      const memeImages = [
+        // ✅ 表情包也同理（想自動產生就把圖片加在這裡）
+        { src: './img/sticker/smile.gif', alt: 'smile' },
+        { src: './img/sticker/hmmm.png', alt: 'hmmm' },
+        { src: './img/sticker/0x0_2.png', alt: '0x0_2' },
+        { src: './img/sticker/0x0.png', alt: '0x0' },
+        { src: './img/sticker/0x0_1_have word.png', alt: '0x0_1_have word' },
+        { src: './img/sticker/0x0_1.png', alt: '0x0_1' },
+        { src: './img/sticker/miniukon-happy.png', alt: 'miniukon-happy' },
+        { src: './img/sticker/miniukon-happy2.png', alt: 'miniukon-happy2' },
+        { src: './img/sticker/miniukon-soulout.png', alt: 'miniukon-soulout' },
+        { src: './img/sticker/miniukon-soulout2.png', alt: 'miniukon-soulout2' },
+        { src: './img/sticker/unhappy.png', alt: 'unhappy' },
+        { src: './img/sticker/Y.png', alt: 'Y' },
+      ];
+
+      function renderGallery(containerId, items, label) {
+        const root = document.getElementById(containerId);
+        if (!root) {
+          console.warn('[Gallery] missing container:', containerId);
+          return;
+        }
+        console.log(`[Gallery] render ${label}:`, items.length);
+        root.innerHTML = '';
+
+        items.forEach((it, i) => {
+          const a = document.createElement('a');
+          a.className = 'mItem';
+          a.href = '#';
+          a.onclick = () => false;
+          a.title = it.alt || `${label} ${i + 1}`;
+
+          const frame = document.createElement('div');
+          frame.className = 'mFrame';
+          // No forced aspect; use natural image size
+
+          const ph = document.createElement('div');
+          ph.className = 'ph';
+          ph.textContent = `${label}`;
+
+          const img = document.createElement('img');
+          img.loading = 'lazy';
+          img.alt = it.alt || `${label} ${i + 1}`;
+          img.setAttribute('data-src', it.src || '');
+
+          // Debug: catch missing file quickly
+          img.addEventListener('error', () => {
+            console.warn('[Gallery] image failed to load:', { label, i, src: it.src });
+          });
+          img.addEventListener('load', () => {
+            console.log('[Gallery] image loaded:', { label, i, src: it.src });
+          }, { once: true });
+
+          frame.appendChild(ph);
+          frame.appendChild(img);
+          a.appendChild(frame);
+          root.appendChild(a);
+        });
+      }
+
+      // Build galleries BEFORE masonry hydration
+      renderGallery('avatarMasonry', avatarImages, 'Avatar');
+      renderGallery('memeMasonry', memeImages, 'Meme');
+
+      initMasonry();
+
+      // -----------------------------
+      // Minimal runtime checks (dev-friendly)
+      // -----------------------------
+      console.assert(document.querySelector('header'), 'Expected <header> to exist');
+      console.assert(document.querySelector('#worlds'), 'Expected #worlds section to exist');
+
+      console.log('[Init] Script ready');
+    })();
+  </script>
+</body>
+
+</html>
